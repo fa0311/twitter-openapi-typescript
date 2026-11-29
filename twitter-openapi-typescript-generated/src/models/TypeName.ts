@@ -24,6 +24,7 @@ export const TypeName = {
     TimelineTwitterList: 'TimelineTwitterList',
     TimelineLabel: 'TimelineLabel',
     TimelineEventSummary: 'TimelineEventSummary',
+    TimelineSmartTag: 'TimelineSmartTag',
     AiTrend: 'AiTrend',
     TimelineRichText: 'TimelineRichText',
     TimelineTimelineItem: 'TimelineTimelineItem',

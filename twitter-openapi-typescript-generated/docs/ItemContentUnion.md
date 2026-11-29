@@ -24,6 +24,7 @@ Name | Type
 `userResults` | [UserResults](UserResults.md)
 `clientEventInfo` | [ClientEventInfo](ClientEventInfo.md)
 `content` | [TimelineMessagePromptContent](TimelineMessagePromptContent.md)
+`impressionCallbacks` | [Array&lt;Callback&gt;](Callback.md)
 `communityResults` | [CommunityResult](CommunityResult.md)
 `tombstoneDisplayType` | string
 `tombstoneInfo` | [TombstoneInfo](TombstoneInfo.md)
@@ -55,6 +56,11 @@ Name | Type
 `eventSummaryUrl` | [SocialContextLandingUrl](SocialContextLandingUrl.md)
 `media` | [EventSummaryMedia](EventSummaryMedia.md)
 `title` | string
+`active` | boolean
+`restId` | string
+`supportsOhlc` | boolean
+`themeOverride` | string
+`tradablePlatforms` | Array&lt;object&gt;
 
 ## Example
 
@@ -81,6 +87,7 @@ const example = {
   "userResults": null,
   "clientEventInfo": null,
   "content": null,
+  "impressionCallbacks": null,
   "communityResults": null,
   "tombstoneDisplayType": null,
   "tombstoneInfo": null,
@@ -112,6 +119,11 @@ const example = {
   "eventSummaryUrl": null,
   "media": null,
   "title": null,
+  "active": null,
+  "restId": null,
+  "supportsOhlc": null,
+  "themeOverride": null,
+  "tradablePlatforms": null,
 } satisfies ItemContentUnion
 
 console.log(example)

@@ -20,6 +20,13 @@ import {
     TimelineMessagePromptButtonToJSON,
     TimelineMessagePromptButtonToJSONTyped,
 } from './TimelineMessagePromptButton';
+import type { TimelineMessagePromptImage } from './TimelineMessagePromptImage';
+import {
+    TimelineMessagePromptImageFromJSON,
+    TimelineMessagePromptImageFromJSONTyped,
+    TimelineMessagePromptImageToJSON,
+    TimelineMessagePromptImageToJSONTyped,
+} from './TimelineMessagePromptImage';
 import type { TimelineMessagePromptRichText } from './TimelineMessagePromptRichText';
 import {
     TimelineMessagePromptRichTextFromJSON,
@@ -49,7 +56,19 @@ export interface TimelineMessagePromptContent {
     /**
      * 
      */
-    headerText: string;
+    headerImage?: TimelineMessagePromptImage;
+    /**
+     * 
+     */
+    headerRichText?: TimelineMessagePromptRichText;
+    /**
+     * 
+     */
+    headerText?: string;
+    /**
+     * 
+     */
+    optionalHeaderText?: string;
     /**
      * 
      */
@@ -61,7 +80,6 @@ export interface TimelineMessagePromptContent {
  */
 export function instanceOfTimelineMessagePromptContent(value: object): value is TimelineMessagePromptContent {
     if (!('contentType' in value) || value['contentType'] === undefined) return false;
-    if (!('headerText' in value) || value['headerText'] === undefined) return false;
     return true;
 }
 
@@ -78,7 +96,10 @@ export function TimelineMessagePromptContentFromJSONTyped(json: any, ignoreDiscr
         'bodyRichText': json['bodyRichText'] == null ? undefined : TimelineMessagePromptRichTextFromJSON(json['bodyRichText']),
         'bodyText': json['bodyText'] == null ? undefined : json['bodyText'],
         'contentType': json['contentType'],
-        'headerText': json['headerText'],
+        'headerImage': json['headerImage'] == null ? undefined : TimelineMessagePromptImageFromJSON(json['headerImage']),
+        'headerRichText': json['headerRichText'] == null ? undefined : TimelineMessagePromptRichTextFromJSON(json['headerRichText']),
+        'headerText': json['headerText'] == null ? undefined : json['headerText'],
+        'optionalHeaderText': json['optionalHeaderText'] == null ? undefined : json['optionalHeaderText'],
         'primaryButtonAction': json['primaryButtonAction'] == null ? undefined : TimelineMessagePromptButtonFromJSON(json['primaryButtonAction']),
     };
 }
@@ -97,7 +118,10 @@ export function TimelineMessagePromptContentToJSONTyped(value?: TimelineMessageP
         'bodyRichText': TimelineMessagePromptRichTextToJSON(value['bodyRichText']),
         'bodyText': value['bodyText'],
         'contentType': value['contentType'],
+        'headerImage': TimelineMessagePromptImageToJSON(value['headerImage']),
+        'headerRichText': TimelineMessagePromptRichTextToJSON(value['headerRichText']),
         'headerText': value['headerText'],
+        'optionalHeaderText': value['optionalHeaderText'],
         'primaryButtonAction': TimelineMessagePromptButtonToJSON(value['primaryButtonAction']),
     };
 }

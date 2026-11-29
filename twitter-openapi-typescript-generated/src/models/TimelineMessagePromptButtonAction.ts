@@ -13,6 +13,21 @@
  */
 
 import { mapValues } from '../runtime';
+import type { Callback } from './Callback';
+import {
+    CallbackFromJSON,
+    CallbackFromJSONTyped,
+    CallbackToJSON,
+    CallbackToJSONTyped,
+} from './Callback';
+import type { CtaClientEventInfo } from './CtaClientEventInfo';
+import {
+    CtaClientEventInfoFromJSON,
+    CtaClientEventInfoFromJSONTyped,
+    CtaClientEventInfoToJSON,
+    CtaClientEventInfoToJSONTyped,
+} from './CtaClientEventInfo';
+
 /**
  * 
  * @export
@@ -22,7 +37,15 @@ export interface TimelineMessagePromptButtonAction {
     /**
      * 
      */
+    clientEventInfo?: CtaClientEventInfo;
+    /**
+     * 
+     */
     dismissOnClick: boolean;
+    /**
+     * 
+     */
+    onClickCallbacks?: Array<Callback>;
     /**
      * 
      */
@@ -48,7 +71,9 @@ export function TimelineMessagePromptButtonActionFromJSONTyped(json: any, ignore
     }
     return {
         
+        'clientEventInfo': json['clientEventInfo'] == null ? undefined : CtaClientEventInfoFromJSON(json['clientEventInfo']),
         'dismissOnClick': json['dismissOnClick'],
+        'onClickCallbacks': json['onClickCallbacks'] == null ? undefined : ((json['onClickCallbacks'] as Array<any>).map(CallbackFromJSON)),
         'url': json['url'],
     };
 }
@@ -64,7 +89,9 @@ export function TimelineMessagePromptButtonActionToJSONTyped(value?: TimelineMes
 
     return {
         
+        'clientEventInfo': CtaClientEventInfoToJSON(value['clientEventInfo']),
         'dismissOnClick': value['dismissOnClick'],
+        'onClickCallbacks': value['onClickCallbacks'] == null ? undefined : ((value['onClickCallbacks'] as Array<any>).map(CallbackToJSON)),
         'url': value['url'],
     };
 }

@@ -62,6 +62,13 @@ import {
     TimelinePromptFromJSONTyped,
     TimelinePromptToJSON,
 } from './TimelinePrompt';
+import type { TimelineSmartTag } from './TimelineSmartTag';
+import {
+    instanceOfTimelineSmartTag,
+    TimelineSmartTagFromJSON,
+    TimelineSmartTagFromJSONTyped,
+    TimelineSmartTagToJSON,
+} from './TimelineSmartTag';
 import type { TimelineTimelineCursor } from './TimelineTimelineCursor';
 import {
     instanceOfTimelineTimelineCursor,
@@ -110,7 +117,7 @@ import {
  * 
  * @export
  */
-export type ItemContentUnion = { typename: 'TimelineCommunity' } & TimelineCommunity | { typename: 'TimelineEventSummary' } & TimelineEventSummary | { typename: 'TimelineFrame' } & TimelineFrame | { typename: 'TimelineLabel' } & TimelineLabel | { typename: 'TimelineMessagePrompt' } & TimelineMessagePrompt | { typename: 'TimelineNotification' } & TimelineNotification | { typename: 'TimelinePrompt' } & TimelinePrompt | { typename: 'TimelineTimelineCursor' } & TimelineTimelineCursor | { typename: 'TimelineTombstone' } & TimelineTombstone | { typename: 'TimelineTrend' } & TimelineTrend | { typename: 'TimelineTweet' } & TimelineTweet | { typename: 'TimelineTwitterList' } & TimelineTwitterList | { typename: 'TimelineUser' } & TimelineUser;
+export type ItemContentUnion = { typename: 'TimelineCommunity' } & TimelineCommunity | { typename: 'TimelineEventSummary' } & TimelineEventSummary | { typename: 'TimelineFrame' } & TimelineFrame | { typename: 'TimelineLabel' } & TimelineLabel | { typename: 'TimelineMessagePrompt' } & TimelineMessagePrompt | { typename: 'TimelineNotification' } & TimelineNotification | { typename: 'TimelinePrompt' } & TimelinePrompt | { typename: 'TimelineSmartTag' } & TimelineSmartTag | { typename: 'TimelineTimelineCursor' } & TimelineTimelineCursor | { typename: 'TimelineTombstone' } & TimelineTombstone | { typename: 'TimelineTrend' } & TimelineTrend | { typename: 'TimelineTweet' } & TimelineTweet | { typename: 'TimelineTwitterList' } & TimelineTwitterList | { typename: 'TimelineUser' } & TimelineUser;
 
 export function ItemContentUnionFromJSON(json: any): ItemContentUnion {
     return ItemContentUnionFromJSONTyped(json, false);
@@ -135,6 +142,8 @@ export function ItemContentUnionFromJSONTyped(json: any, ignoreDiscriminator: bo
             return Object.assign({}, TimelineNotificationFromJSONTyped(json, true), { typename: 'TimelineNotification' } as const);
         case 'TimelinePrompt':
             return Object.assign({}, TimelinePromptFromJSONTyped(json, true), { typename: 'TimelinePrompt' } as const);
+        case 'TimelineSmartTag':
+            return Object.assign({}, TimelineSmartTagFromJSONTyped(json, true), { typename: 'TimelineSmartTag' } as const);
         case 'TimelineTimelineCursor':
             return Object.assign({}, TimelineTimelineCursorFromJSONTyped(json, true), { typename: 'TimelineTimelineCursor' } as const);
         case 'TimelineTombstone':
@@ -175,6 +184,8 @@ export function ItemContentUnionToJSONTyped(value?: ItemContentUnion | null, ign
             return Object.assign({}, TimelineNotificationToJSON(value), { '__typename': 'TimelineNotification' } as const);
         case 'TimelinePrompt':
             return Object.assign({}, TimelinePromptToJSON(value), { '__typename': 'TimelinePrompt' } as const);
+        case 'TimelineSmartTag':
+            return Object.assign({}, TimelineSmartTagToJSON(value), { '__typename': 'TimelineSmartTag' } as const);
         case 'TimelineTimelineCursor':
             return Object.assign({}, TimelineTimelineCursorToJSON(value), { '__typename': 'TimelineTimelineCursor' } as const);
         case 'TimelineTombstone':

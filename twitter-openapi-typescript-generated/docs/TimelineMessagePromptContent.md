@@ -9,7 +9,10 @@ Name | Type
 `bodyRichText` | [TimelineMessagePromptRichText](TimelineMessagePromptRichText.md)
 `bodyText` | string
 `contentType` | string
+`headerImage` | [TimelineMessagePromptImage](TimelineMessagePromptImage.md)
+`headerRichText` | [TimelineMessagePromptRichText](TimelineMessagePromptRichText.md)
 `headerText` | string
+`optionalHeaderText` | string
 `primaryButtonAction` | [TimelineMessagePromptButton](TimelineMessagePromptButton.md)
 
 ## Example
@@ -22,7 +25,10 @@ const example = {
   "bodyRichText": null,
   "bodyText": null,
   "contentType": null,
+  "headerImage": null,
+  "headerRichText": null,
   "headerText": null,
+  "optionalHeaderText": null,
   "primaryButtonAction": null,
 } satisfies TimelineMessagePromptContent
 

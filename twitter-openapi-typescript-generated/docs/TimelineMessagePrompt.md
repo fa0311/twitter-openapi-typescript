@@ -8,6 +8,7 @@ Name | Type
 ------------ | -------------
 `typename` | [TypeName](TypeName.md)
 `content` | [TimelineMessagePromptContent](TimelineMessagePromptContent.md)
+`impressionCallbacks` | [Array&lt;Callback&gt;](Callback.md)
 `itemType` | [ContentItemType](ContentItemType.md)
 
 ## Example
@@ -19,6 +20,7 @@ import type { TimelineMessagePrompt } from 'twitter-openapi-typescript-generated
 const example = {
   "typename": null,
   "content": null,
+  "impressionCallbacks": null,
   "itemType": null,
 } satisfies TimelineMessagePrompt
 

@@ -6,7 +6,9 @@
 
 Name | Type
 ------------ | -------------
+`clientEventInfo` | [CtaClientEventInfo](CtaClientEventInfo.md)
 `dismissOnClick` | boolean
+`onClickCallbacks` | [Array&lt;Callback&gt;](Callback.md)
 `url` | string
 
 ## Example
@@ -16,7 +18,9 @@ import type { TimelineMessagePromptButtonAction } from 'twitter-openapi-typescri
 
 // TODO: Update the object below with actual values
 const example = {
+  "clientEventInfo": null,
   "dismissOnClick": null,
+  "onClickCallbacks": null,
   "url": null,
 } satisfies TimelineMessagePromptButtonAction
 

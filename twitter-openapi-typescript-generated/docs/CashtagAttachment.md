@@ -6,8 +6,12 @@
 
 Name | Type
 ------------ | -------------
+`candleSize` | string
+`fromTimestampMs` | string
 `restId` | string
 `sizeVariant` | number
+`timeframe` | string
+`toTimestampMs` | string
 
 ## Example
 
@@ -16,8 +20,12 @@ import type { CashtagAttachment } from 'twitter-openapi-typescript-generated'
 
 // TODO: Update the object below with actual values
 const example = {
+  "candleSize": null,
+  "fromTimestampMs": null,
   "restId": null,
   "sizeVariant": null,
+  "timeframe": null,
+  "toTimestampMs": null,
 } satisfies CashtagAttachment
 
 console.log(example)

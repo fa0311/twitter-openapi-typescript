@@ -175,6 +175,7 @@ docs/ContentEntryType.md
 docs/ContentItemType.md
 docs/ContentUnion.md
 docs/ConversationControl.md
+docs/ConversationControlDetails.md
 docs/ConversationDetails.md
 docs/ConversationMetadata.md
 docs/ConversationOwner.md
@@ -496,6 +497,8 @@ docs/TimelineMessagePrompt.md
 docs/TimelineMessagePromptButton.md
 docs/TimelineMessagePromptButtonAction.md
 docs/TimelineMessagePromptContent.md
+docs/TimelineMessagePromptImage.md
+docs/TimelineMessagePromptImageVariant.md
 docs/TimelineMessagePromptRichText.md
 docs/TimelineMessagePromptRichTextEntity.md
 docs/TimelineMessagePromptRichTextEntityRef.md
@@ -514,6 +517,7 @@ docs/TimelineShowAlertColorConfig.md
 docs/TimelineShowAlertIconDisplayInfo.md
 docs/TimelineShowAlertRichText.md
 docs/TimelineShowCover.md
+docs/TimelineSmartTag.md
 docs/TimelineTerminateTimeline.md
 docs/TimelineTimelineCursor.md
 docs/TimelineTimelineItem.md
@@ -866,6 +870,7 @@ src/models/ContentEntryType.ts
 src/models/ContentItemType.ts
 src/models/ContentUnion.ts
 src/models/ConversationControl.ts
+src/models/ConversationControlDetails.ts
 src/models/ConversationDetails.ts
 src/models/ConversationMetadata.ts
 src/models/ConversationOwner.ts
@@ -1184,6 +1189,8 @@ src/models/TimelineMessagePrompt.ts
 src/models/TimelineMessagePromptButton.ts
 src/models/TimelineMessagePromptButtonAction.ts
 src/models/TimelineMessagePromptContent.ts
+src/models/TimelineMessagePromptImage.ts
+src/models/TimelineMessagePromptImageVariant.ts
 src/models/TimelineMessagePromptRichText.ts
 src/models/TimelineMessagePromptRichTextEntity.ts
 src/models/TimelineMessagePromptRichTextEntityRef.ts
@@ -1202,6 +1209,7 @@ src/models/TimelineShowAlertColorConfig.ts
 src/models/TimelineShowAlertIconDisplayInfo.ts
 src/models/TimelineShowAlertRichText.ts
 src/models/TimelineShowCover.ts
+src/models/TimelineSmartTag.ts
 src/models/TimelineTerminateTimeline.ts
 src/models/TimelineTimelineCursor.ts
 src/models/TimelineTimelineItem.ts

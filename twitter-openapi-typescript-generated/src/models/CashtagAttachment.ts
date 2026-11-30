@@ -22,11 +22,27 @@ export interface CashtagAttachment {
     /**
      * 
      */
+    candleSize?: string;
+    /**
+     * 
+     */
+    fromTimestampMs?: string;
+    /**
+     * 
+     */
     restId: string;
     /**
      * 
      */
     sizeVariant?: number;
+    /**
+     * 
+     */
+    timeframe?: string;
+    /**
+     * 
+     */
+    toTimestampMs?: string;
 }
 
 /**
@@ -47,8 +63,12 @@ export function CashtagAttachmentFromJSONTyped(json: any, ignoreDiscriminator: b
     }
     return {
         
+        'candleSize': json['candle_size'] == null ? undefined : json['candle_size'],
+        'fromTimestampMs': json['from_timestamp_ms'] == null ? undefined : json['from_timestamp_ms'],
         'restId': json['rest_id'],
         'sizeVariant': json['size_variant'] == null ? undefined : json['size_variant'],
+        'timeframe': json['timeframe'] == null ? undefined : json['timeframe'],
+        'toTimestampMs': json['to_timestamp_ms'] == null ? undefined : json['to_timestamp_ms'],
     };
 }
 
@@ -63,8 +83,12 @@ export function CashtagAttachmentToJSONTyped(value?: CashtagAttachment | null, i
 
     return {
         
+        'candle_size': value['candleSize'],
+        'from_timestamp_ms': value['fromTimestampMs'],
         'rest_id': value['restId'],
         'size_variant': value['sizeVariant'],
+        'timeframe': value['timeframe'],
+        'to_timestamp_ms': value['toTimestampMs'],
     };
 }
 

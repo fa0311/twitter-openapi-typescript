@@ -20,6 +20,13 @@ import {
     TypeNameToJSON,
     TypeNameToJSONTyped,
 } from './TypeName';
+import type { Callback } from './Callback';
+import {
+    CallbackFromJSON,
+    CallbackFromJSONTyped,
+    CallbackToJSON,
+    CallbackToJSONTyped,
+} from './Callback';
 import type { TimelineMessagePromptContent } from './TimelineMessagePromptContent';
 import {
     TimelineMessagePromptContentFromJSON,
@@ -52,6 +59,10 @@ export interface TimelineMessagePrompt {
     /**
      * 
      */
+    impressionCallbacks?: Array<Callback>;
+    /**
+     * 
+     */
     itemType: ContentItemType;
 }
 
@@ -79,6 +90,7 @@ export function TimelineMessagePromptFromJSONTyped(json: any, ignoreDiscriminato
         
         'typename': TypeNameFromJSON(json['__typename']),
         'content': TimelineMessagePromptContentFromJSON(json['content']),
+        'impressionCallbacks': json['impressionCallbacks'] == null ? undefined : ((json['impressionCallbacks'] as Array<any>).map(CallbackFromJSON)),
         'itemType': ContentItemTypeFromJSON(json['itemType']),
     };
 }
@@ -96,6 +108,7 @@ export function TimelineMessagePromptToJSONTyped(value?: TimelineMessagePrompt |
         
         '__typename': TypeNameToJSON(value['typename']),
         'content': TimelineMessagePromptContentToJSON(value['content']),
+        'impressionCallbacks': value['impressionCallbacks'] == null ? undefined : ((value['impressionCallbacks'] as Array<any>).map(CallbackToJSON)),
         'itemType': ContentItemTypeToJSON(value['itemType']),
     };
 }

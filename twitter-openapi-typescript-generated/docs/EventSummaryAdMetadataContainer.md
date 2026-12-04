@@ -6,8 +6,10 @@
 
 Name | Type
 ------------ | -------------
+`allowSpineClicks` | boolean
 `isQuickPromote` | boolean
 `renderSalesCtaWebsiteCard` | boolean
+`showOverlayOnFirstCard` | boolean
 
 ## Example
 
@@ -16,8 +18,10 @@ import type { EventSummaryAdMetadataContainer } from 'twitter-openapi-typescript
 
 // TODO: Update the object below with actual values
 const example = {
+  "allowSpineClicks": null,
   "isQuickPromote": null,
   "renderSalesCtaWebsiteCard": null,
+  "showOverlayOnFirstCard": null,
 } satisfies EventSummaryAdMetadataContainer
 
 console.log(example)

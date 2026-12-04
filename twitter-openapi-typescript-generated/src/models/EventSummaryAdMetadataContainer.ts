@@ -22,11 +22,19 @@ export interface EventSummaryAdMetadataContainer {
     /**
      * 
      */
+    allowSpineClicks?: boolean;
+    /**
+     * 
+     */
     isQuickPromote: boolean;
     /**
      * 
      */
     renderSalesCtaWebsiteCard: boolean;
+    /**
+     * 
+     */
+    showOverlayOnFirstCard?: boolean;
 }
 
 /**
@@ -48,8 +56,10 @@ export function EventSummaryAdMetadataContainerFromJSONTyped(json: any, ignoreDi
     }
     return {
         
+        'allowSpineClicks': json['allowSpineClicks'] == null ? undefined : json['allowSpineClicks'],
         'isQuickPromote': json['isQuickPromote'],
         'renderSalesCtaWebsiteCard': json['renderSalesCtaWebsiteCard'],
+        'showOverlayOnFirstCard': json['showOverlayOnFirstCard'] == null ? undefined : json['showOverlayOnFirstCard'],
     };
 }
 
@@ -64,8 +74,10 @@ export function EventSummaryAdMetadataContainerToJSONTyped(value?: EventSummaryA
 
     return {
         
+        'allowSpineClicks': value['allowSpineClicks'],
         'isQuickPromote': value['isQuickPromote'],
         'renderSalesCtaWebsiteCard': value['renderSalesCtaWebsiteCard'],
+        'showOverlayOnFirstCard': value['showOverlayOnFirstCard'],
     };
 }
 

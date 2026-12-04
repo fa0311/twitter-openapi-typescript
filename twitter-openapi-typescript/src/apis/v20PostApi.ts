@@ -22,13 +22,16 @@ export class V20PostApiUtils {
 
   /** feedbackType and actionMetadata are the query of a feedbackUrl in the timeline. */
   async postTimelineFeedback(param: PostTimelineFeedbackParam): Promise<TwitterApiUtilsResponse<undefined>> {
-    const response = await this.api.postTimelineFeedbackRaw({
-      feedbackType: param.feedbackType,
-      actionMetadata: param.actionMetadata,
-      feedbackType2: param.feedbackType, // the form repeats the query's feedback_type
-      undo: param.undo ? 'true' : 'false',
-      ...param.extraParam,
-    });
+    const response = await this.api.postTimelineFeedbackRaw(
+      {
+        feedbackType: param.feedbackType,
+        actionMetadata: param.actionMetadata,
+        feedbackType2: param.feedbackType, // the form repeats the query's feedback_type
+        undo: param.undo ? 'true' : 'false',
+        ...param.extraParam,
+      },
+      this.initOverrides({ '@method': 'POST', '@path': '/i/api/2/timeline/feedback.json' }),
+    );
     return {
       raw: { response: response.raw },
       header: buildHeader(response.raw.headers),

@@ -44,7 +44,7 @@ export interface EventSummaryPromotedMetadata {
     /**
      * 
      */
-    adMetadataContainer: EventSummaryAdMetadataContainer;
+    adMetadataContainer?: EventSummaryAdMetadataContainer;
     /**
      * 
      */
@@ -83,7 +83,6 @@ export interface EventSummaryPromotedMetadata {
  * Check if a given object implements the EventSummaryPromotedMetadata interface.
  */
 export function instanceOfEventSummaryPromotedMetadata(value: object): value is EventSummaryPromotedMetadata {
-    if (!('adMetadataContainer' in value) || value['adMetadataContainer'] === undefined) return false;
     if ((!('advertiserResults' in (value as Record<string, any>)) && !('advertiser_results' in (value as Record<string, any>))) || ((value as Record<string, any>)['advertiserResults'] === undefined && (value as Record<string, any>)['advertiser_results'] === undefined)) return false;
     if (!('disclosureType' in value) || value['disclosureType'] === undefined) return false;
     if (!('impressionId' in value) || value['impressionId'] === undefined) return false;
@@ -105,7 +104,7 @@ export function EventSummaryPromotedMetadataFromJSONTyped(json: any, ignoreDiscr
     }
     return {
         
-        'adMetadataContainer': EventSummaryAdMetadataContainerFromJSON(json['adMetadataContainer']),
+        'adMetadataContainer': json['adMetadataContainer'] == null ? undefined : EventSummaryAdMetadataContainerFromJSON(json['adMetadataContainer']),
         'advertiserResults': UserResultsFromJSON(json['advertiser_results']),
         'disclosureType': json['disclosureType'],
         'impressionId': json['impressionId'],

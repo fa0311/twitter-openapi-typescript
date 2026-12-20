@@ -10,6 +10,7 @@ Name | Type
 `clientEventInfo` | [FeedbackClientEventInfo](FeedbackClientEventInfo.md)
 `confirmation` | string
 `confirmationDisplayType` | string
+`encodedFeedbackRequest` | string
 `feedbackType` | string
 `feedbackUrl` | string
 `hasUndoAction` | boolean
@@ -27,6 +28,7 @@ const example = {
   "clientEventInfo": null,
   "confirmation": null,
   "confirmationDisplayType": null,
+  "encodedFeedbackRequest": null,
   "feedbackType": null,
   "feedbackUrl": null,
   "hasUndoAction": null,

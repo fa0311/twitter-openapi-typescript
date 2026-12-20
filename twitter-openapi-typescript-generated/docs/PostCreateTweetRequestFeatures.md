@@ -31,6 +31,7 @@ Name | Type
 `responsiveWebGrokShareAttachmentEnabled` | boolean
 `responsiveWebGrokShowGrokTranslatedPost` | boolean
 `responsiveWebJetfuelFrame` | boolean
+`responsiveWebMadeOnXLabelEnabled` | boolean
 `responsiveWebNestedQuotePreviewEnabled` | boolean
 `responsiveWebProfileRedirectEnabled` | boolean
 `responsiveWebTwitterArticleTweetConsumptionEnabled` | boolean
@@ -43,6 +44,7 @@ Name | Type
 `tweetWithVisibilityResultsPreferGqlLimitedActionsPolicyEnabled` | boolean
 `verifiedPhoneLabelEnabled` | boolean
 `viewCountsEverywhereApiEnabled` | boolean
+`xElectionsPostContextEnabled` | boolean
 
 ## Example
 
@@ -61,7 +63,7 @@ const example = {
   "longformNotetweetsConsumptionEnabled": true,
   "longformNotetweetsInlineMediaEnabled": false,
   "longformNotetweetsRichTextReadEnabled": true,
-  "postCtasFetchEnabled": false,
+  "postCtasFetchEnabled": true,
   "premiumContentApiReadEnabled": false,
   "profileLabelImprovementsPcfLabelInPostEnabled": true,
   "responsiveWebEditTweetApiEnabled": true,
@@ -76,6 +78,7 @@ const example = {
   "responsiveWebGrokShareAttachmentEnabled": true,
   "responsiveWebGrokShowGrokTranslatedPost": true,
   "responsiveWebJetfuelFrame": true,
+  "responsiveWebMadeOnXLabelEnabled": false,
   "responsiveWebNestedQuotePreviewEnabled": true,
   "responsiveWebProfileRedirectEnabled": true,
   "responsiveWebTwitterArticleTweetConsumptionEnabled": true,
@@ -88,6 +91,7 @@ const example = {
   "tweetWithVisibilityResultsPreferGqlLimitedActionsPolicyEnabled": true,
   "verifiedPhoneLabelEnabled": false,
   "viewCountsEverywhereApiEnabled": true,
+  "xElectionsPostContextEnabled": true,
 } satisfies PostCreateTweetRequestFeatures
 
 console.log(example)

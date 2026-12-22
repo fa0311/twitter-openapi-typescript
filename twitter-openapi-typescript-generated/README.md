@@ -767,6 +767,7 @@ All URIs are relative to *https://x.com/i/api*
 - [TweetPreviewDisplayCta](docs/TweetPreviewDisplayCta.md)
 - [TweetPreviewDisplayCtaUrl](docs/TweetPreviewDisplayCtaUrl.md)
 - [TweetPreviewDisplayTweet](docs/TweetPreviewDisplayTweet.md)
+- [TweetPreviewDisplayTweetReplyTo](docs/TweetPreviewDisplayTweetReplyTo.md)
 - [TweetPreviewDisplayTweetViewCount](docs/TweetPreviewDisplayTweetViewCount.md)
 - [TweetPreviousCounts](docs/TweetPreviousCounts.md)
 - [TweetResultByRestIdData](docs/TweetResultByRestIdData.md)

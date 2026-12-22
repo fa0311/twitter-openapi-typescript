@@ -27,6 +27,13 @@ import {
     UserResultCoreToJSON,
     UserResultCoreToJSONTyped,
 } from './UserResultCore';
+import type { TweetPreviewDisplayTweetReplyTo } from './TweetPreviewDisplayTweetReplyTo';
+import {
+    TweetPreviewDisplayTweetReplyToFromJSON,
+    TweetPreviewDisplayTweetReplyToFromJSONTyped,
+    TweetPreviewDisplayTweetReplyToToJSON,
+    TweetPreviewDisplayTweetReplyToToJSONTyped,
+} from './TweetPreviewDisplayTweetReplyTo';
 import type { TweetPreviewDisplayTweetViewCount } from './TweetPreviewDisplayTweetViewCount';
 import {
     TweetPreviewDisplayTweetViewCountFromJSON,
@@ -73,6 +80,10 @@ export interface TweetPreviewDisplayTweet {
      * 
      */
     replyCount: number;
+    /**
+     * 
+     */
+    replyToResults?: TweetPreviewDisplayTweetReplyTo;
     /**
      * 
      */
@@ -127,6 +138,7 @@ export function TweetPreviewDisplayTweetFromJSONTyped(json: any, ignoreDiscrimin
         'favoriteCount': json['favorite_count'],
         'quoteCount': json['quote_count'],
         'replyCount': json['reply_count'],
+        'replyToResults': json['reply_to_results'] == null ? undefined : TweetPreviewDisplayTweetReplyToFromJSON(json['reply_to_results']),
         'restId': json['rest_id'],
         'retweetCount': json['retweet_count'],
         'text': json['text'],
@@ -153,6 +165,7 @@ export function TweetPreviewDisplayTweetToJSONTyped(value?: TweetPreviewDisplayT
         'favorite_count': value['favoriteCount'],
         'quote_count': value['quoteCount'],
         'reply_count': value['replyCount'],
+        'reply_to_results': TweetPreviewDisplayTweetReplyToToJSON(value['replyToResults']),
         'rest_id': value['restId'],
         'retweet_count': value['retweetCount'],
         'text': value['text'],

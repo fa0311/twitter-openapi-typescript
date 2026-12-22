@@ -14,6 +14,7 @@ Name | Type
 `favoriteCount` | number
 `quoteCount` | number
 `replyCount` | number
+`replyToResults` | [TweetPreviewDisplayTweetReplyTo](TweetPreviewDisplayTweetReplyTo.md)
 `restId` | string
 `retweetCount` | number
 `text` | string
@@ -34,6 +35,7 @@ const example = {
   "favoriteCount": null,
   "quoteCount": null,
   "replyCount": null,
+  "replyToResults": null,
   "restId": null,
   "retweetCount": null,
   "text": null,

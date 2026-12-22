@@ -570,6 +570,7 @@ export * from './TweetPreviewDisplay';
 export * from './TweetPreviewDisplayCta';
 export * from './TweetPreviewDisplayCtaUrl';
 export * from './TweetPreviewDisplayTweet';
+export * from './TweetPreviewDisplayTweetReplyTo';
 export * from './TweetPreviewDisplayTweetViewCount';
 export * from './TweetPreviousCounts';
 export * from './TweetResultByRestIdData';

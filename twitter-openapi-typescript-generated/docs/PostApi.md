@@ -564,7 +564,7 @@ async function example() {
 
   const body = {
     // string
-    pathQueryId: wR5Z_lEibLvkew3tF9w-Sg,
+    pathQueryId: l4hk8uVGvR-a8kzQ4nOhPA,
     // PostCreateTweetRequest | body
     postCreateTweetRequest: ...,
   } satisfies PostCreateTweetOperationRequest;
@@ -586,7 +586,7 @@ example().catch(console.error);
 
 | Name | Type | Description  | Notes |
 |------------- | ------------- | ------------- | -------------|
-| **pathQueryId** | `string` |  | [Defaults to `&#39;wR5Z_lEibLvkew3tF9w-Sg&#39;`] |
+| **pathQueryId** | `string` |  | [Defaults to `&#39;l4hk8uVGvR-a8kzQ4nOhPA&#39;`] |
 | **postCreateTweetRequest** | [PostCreateTweetRequest](PostCreateTweetRequest.md) | body | |
 
 ### Return type

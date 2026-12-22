@@ -30,7 +30,7 @@ export interface AiTrendCore {
     /**
      * 
      */
-    hook: string;
+    hook?: string;
     /**
      * 
      */
@@ -43,7 +43,6 @@ export interface AiTrendCore {
 export function instanceOfAiTrendCore(value: object): value is AiTrendCore {
     if (!('category' in value) || value['category'] === undefined) return false;
     if ((!('createdAtMs' in (value as Record<string, any>)) && !('created_at_ms' in (value as Record<string, any>))) || ((value as Record<string, any>)['createdAtMs'] === undefined && (value as Record<string, any>)['created_at_ms'] === undefined)) return false;
-    if (!('hook' in value) || value['hook'] === undefined) return false;
     if (!('name' in value) || value['name'] === undefined) return false;
     return true;
 }
@@ -60,7 +59,7 @@ export function AiTrendCoreFromJSONTyped(json: any, ignoreDiscriminator: boolean
         
         'category': json['category'],
         'createdAtMs': json['created_at_ms'],
-        'hook': json['hook'],
+        'hook': json['hook'] == null ? undefined : json['hook'],
         'name': json['name'],
     };
 }

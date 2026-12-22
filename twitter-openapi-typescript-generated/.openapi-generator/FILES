@@ -576,6 +576,7 @@ docs/TweetPreviewDisplay.md
 docs/TweetPreviewDisplayCta.md
 docs/TweetPreviewDisplayCtaUrl.md
 docs/TweetPreviewDisplayTweet.md
+docs/TweetPreviewDisplayTweetReplyTo.md
 docs/TweetPreviewDisplayTweetViewCount.md
 docs/TweetPreviousCounts.md
 docs/TweetResultByRestIdData.md
@@ -1267,6 +1268,7 @@ src/models/TweetPreviewDisplay.ts
 src/models/TweetPreviewDisplayCta.ts
 src/models/TweetPreviewDisplayCtaUrl.ts
 src/models/TweetPreviewDisplayTweet.ts
+src/models/TweetPreviewDisplayTweetReplyTo.ts
 src/models/TweetPreviewDisplayTweetViewCount.ts
 src/models/TweetPreviousCounts.ts
 src/models/TweetResultByRestIdData.ts

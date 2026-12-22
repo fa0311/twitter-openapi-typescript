@@ -46,6 +46,10 @@ export interface FeedbackAction {
     /**
      * 
      */
+    encodedFeedbackRequest?: string;
+    /**
+     * 
+     */
     feedbackType: string;
     /**
      * 
@@ -90,6 +94,7 @@ export function FeedbackActionFromJSONTyped(json: any, ignoreDiscriminator: bool
         'clientEventInfo': json['clientEventInfo'] == null ? undefined : FeedbackClientEventInfoFromJSON(json['clientEventInfo']),
         'confirmation': json['confirmation'],
         'confirmationDisplayType': json['confirmationDisplayType'] == null ? undefined : json['confirmationDisplayType'],
+        'encodedFeedbackRequest': json['encodedFeedbackRequest'] == null ? undefined : json['encodedFeedbackRequest'],
         'feedbackType': json['feedbackType'],
         'feedbackUrl': json['feedbackUrl'] == null ? undefined : json['feedbackUrl'],
         'hasUndoAction': json['hasUndoAction'],
@@ -113,6 +118,7 @@ export function FeedbackActionToJSONTyped(value?: FeedbackAction | null, ignoreD
         'clientEventInfo': FeedbackClientEventInfoToJSON(value['clientEventInfo']),
         'confirmation': value['confirmation'],
         'confirmationDisplayType': value['confirmationDisplayType'],
+        'encodedFeedbackRequest': value['encodedFeedbackRequest'],
         'feedbackType': value['feedbackType'],
         'feedbackUrl': value['feedbackUrl'],
         'hasUndoAction': value['hasUndoAction'],

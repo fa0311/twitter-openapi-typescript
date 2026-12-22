@@ -122,6 +122,10 @@ export interface PostCreateTweetRequestFeatures {
     /**
      * 
      */
+    responsiveWebMadeOnXLabelEnabled: boolean;
+    /**
+     * 
+     */
     responsiveWebNestedQuotePreviewEnabled: boolean;
     /**
      * 
@@ -167,6 +171,10 @@ export interface PostCreateTweetRequestFeatures {
      * 
      */
     viewCountsEverywhereApiEnabled: boolean;
+    /**
+     * 
+     */
+    xElectionsPostContextEnabled: boolean;
 }
 
 /**
@@ -198,6 +206,7 @@ export function instanceOfPostCreateTweetRequestFeatures(value: object): value i
     if ((!('responsiveWebGrokShareAttachmentEnabled' in (value as Record<string, any>)) && !('responsive_web_grok_share_attachment_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['responsiveWebGrokShareAttachmentEnabled'] === undefined && (value as Record<string, any>)['responsive_web_grok_share_attachment_enabled'] === undefined)) return false;
     if ((!('responsiveWebGrokShowGrokTranslatedPost' in (value as Record<string, any>)) && !('responsive_web_grok_show_grok_translated_post' in (value as Record<string, any>))) || ((value as Record<string, any>)['responsiveWebGrokShowGrokTranslatedPost'] === undefined && (value as Record<string, any>)['responsive_web_grok_show_grok_translated_post'] === undefined)) return false;
     if ((!('responsiveWebJetfuelFrame' in (value as Record<string, any>)) && !('responsive_web_jetfuel_frame' in (value as Record<string, any>))) || ((value as Record<string, any>)['responsiveWebJetfuelFrame'] === undefined && (value as Record<string, any>)['responsive_web_jetfuel_frame'] === undefined)) return false;
+    if ((!('responsiveWebMadeOnXLabelEnabled' in (value as Record<string, any>)) && !('responsive_web_made_on_x_label_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['responsiveWebMadeOnXLabelEnabled'] === undefined && (value as Record<string, any>)['responsive_web_made_on_x_label_enabled'] === undefined)) return false;
     if ((!('responsiveWebNestedQuotePreviewEnabled' in (value as Record<string, any>)) && !('responsive_web_nested_quote_preview_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['responsiveWebNestedQuotePreviewEnabled'] === undefined && (value as Record<string, any>)['responsive_web_nested_quote_preview_enabled'] === undefined)) return false;
     if ((!('responsiveWebProfileRedirectEnabled' in (value as Record<string, any>)) && !('responsive_web_profile_redirect_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['responsiveWebProfileRedirectEnabled'] === undefined && (value as Record<string, any>)['responsive_web_profile_redirect_enabled'] === undefined)) return false;
     if ((!('responsiveWebTwitterArticleTweetConsumptionEnabled' in (value as Record<string, any>)) && !('responsive_web_twitter_article_tweet_consumption_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['responsiveWebTwitterArticleTweetConsumptionEnabled'] === undefined && (value as Record<string, any>)['responsive_web_twitter_article_tweet_consumption_enabled'] === undefined)) return false;
@@ -210,6 +219,7 @@ export function instanceOfPostCreateTweetRequestFeatures(value: object): value i
     if ((!('tweetWithVisibilityResultsPreferGqlLimitedActionsPolicyEnabled' in (value as Record<string, any>)) && !('tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['tweetWithVisibilityResultsPreferGqlLimitedActionsPolicyEnabled'] === undefined && (value as Record<string, any>)['tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled'] === undefined)) return false;
     if ((!('verifiedPhoneLabelEnabled' in (value as Record<string, any>)) && !('verified_phone_label_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['verifiedPhoneLabelEnabled'] === undefined && (value as Record<string, any>)['verified_phone_label_enabled'] === undefined)) return false;
     if ((!('viewCountsEverywhereApiEnabled' in (value as Record<string, any>)) && !('view_counts_everywhere_api_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['viewCountsEverywhereApiEnabled'] === undefined && (value as Record<string, any>)['view_counts_everywhere_api_enabled'] === undefined)) return false;
+    if ((!('xElectionsPostContextEnabled' in (value as Record<string, any>)) && !('x_elections_post_context_enabled' in (value as Record<string, any>))) || ((value as Record<string, any>)['xElectionsPostContextEnabled'] === undefined && (value as Record<string, any>)['x_elections_post_context_enabled'] === undefined)) return false;
     return true;
 }
 
@@ -248,6 +258,7 @@ export function PostCreateTweetRequestFeaturesFromJSONTyped(json: any, ignoreDis
         'responsiveWebGrokShareAttachmentEnabled': json['responsive_web_grok_share_attachment_enabled'],
         'responsiveWebGrokShowGrokTranslatedPost': json['responsive_web_grok_show_grok_translated_post'],
         'responsiveWebJetfuelFrame': json['responsive_web_jetfuel_frame'],
+        'responsiveWebMadeOnXLabelEnabled': json['responsive_web_made_on_x_label_enabled'],
         'responsiveWebNestedQuotePreviewEnabled': json['responsive_web_nested_quote_preview_enabled'],
         'responsiveWebProfileRedirectEnabled': json['responsive_web_profile_redirect_enabled'],
         'responsiveWebTwitterArticleTweetConsumptionEnabled': json['responsive_web_twitter_article_tweet_consumption_enabled'],
@@ -260,6 +271,7 @@ export function PostCreateTweetRequestFeaturesFromJSONTyped(json: any, ignoreDis
         'tweetWithVisibilityResultsPreferGqlLimitedActionsPolicyEnabled': json['tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled'],
         'verifiedPhoneLabelEnabled': json['verified_phone_label_enabled'],
         'viewCountsEverywhereApiEnabled': json['view_counts_everywhere_api_enabled'],
+        'xElectionsPostContextEnabled': json['x_elections_post_context_enabled'],
     };
 }
 
@@ -299,6 +311,7 @@ export function PostCreateTweetRequestFeaturesToJSONTyped(value?: PostCreateTwee
         'responsive_web_grok_share_attachment_enabled': value['responsiveWebGrokShareAttachmentEnabled'],
         'responsive_web_grok_show_grok_translated_post': value['responsiveWebGrokShowGrokTranslatedPost'],
         'responsive_web_jetfuel_frame': value['responsiveWebJetfuelFrame'],
+        'responsive_web_made_on_x_label_enabled': value['responsiveWebMadeOnXLabelEnabled'],
         'responsive_web_nested_quote_preview_enabled': value['responsiveWebNestedQuotePreviewEnabled'],
         'responsive_web_profile_redirect_enabled': value['responsiveWebProfileRedirectEnabled'],
         'responsive_web_twitter_article_tweet_consumption_enabled': value['responsiveWebTwitterArticleTweetConsumptionEnabled'],
@@ -311,6 +324,7 @@ export function PostCreateTweetRequestFeaturesToJSONTyped(value?: PostCreateTwee
         'tweet_with_visibility_results_prefer_gql_limited_actions_policy_enabled': value['tweetWithVisibilityResultsPreferGqlLimitedActionsPolicyEnabled'],
         'verified_phone_label_enabled': value['verifiedPhoneLabelEnabled'],
         'view_counts_everywhere_api_enabled': value['viewCountsEverywhereApiEnabled'],
+        'x_elections_post_context_enabled': value['xElectionsPostContextEnabled'],
     };
 }
 

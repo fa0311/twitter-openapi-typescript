@@ -64,7 +64,7 @@ export interface ApiImage {
     /**
      * 
      */
-    salientRect: MediaSalientRect;
+    salientRect?: MediaSalientRect;
 }
 
 
@@ -78,7 +78,6 @@ export function instanceOfApiImage(value: object): value is ApiImage {
     if ((!('originalImgHeight' in (value as Record<string, any>)) && !('original_img_height' in (value as Record<string, any>))) || ((value as Record<string, any>)['originalImgHeight'] === undefined && (value as Record<string, any>)['original_img_height'] === undefined)) return false;
     if ((!('originalImgUrl' in (value as Record<string, any>)) && !('original_img_url' in (value as Record<string, any>))) || ((value as Record<string, any>)['originalImgUrl'] === undefined && (value as Record<string, any>)['original_img_url'] === undefined)) return false;
     if ((!('originalImgWidth' in (value as Record<string, any>)) && !('original_img_width' in (value as Record<string, any>))) || ((value as Record<string, any>)['originalImgWidth'] === undefined && (value as Record<string, any>)['original_img_width'] === undefined)) return false;
-    if ((!('salientRect' in (value as Record<string, any>)) && !('salient_rect' in (value as Record<string, any>))) || ((value as Record<string, any>)['salientRect'] === undefined && (value as Record<string, any>)['salient_rect'] === undefined)) return false;
     return true;
 }
 
@@ -97,7 +96,7 @@ export function ApiImageFromJSONTyped(json: any, ignoreDiscriminator: boolean): 
         'originalImgHeight': json['original_img_height'],
         'originalImgUrl': json['original_img_url'],
         'originalImgWidth': json['original_img_width'],
-        'salientRect': MediaSalientRectFromJSON(json['salient_rect']),
+        'salientRect': json['salient_rect'] == null ? undefined : MediaSalientRectFromJSON(json['salient_rect']),
     };
 }
 

@@ -18,7 +18,7 @@ import type { PostCreateTweetRequest } from 'twitter-openapi-typescript-generate
 // TODO: Update the object below with actual values
 const example = {
   "features": null,
-  "queryId": wR5Z_lEibLvkew3tF9w-Sg,
+  "queryId": l4hk8uVGvR-a8kzQ4nOhPA,
   "variables": null,
 } satisfies PostCreateTweetRequest
 

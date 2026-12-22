@@ -103,7 +103,7 @@ export interface Broadcast {
     /**
      * 
      */
-    periscopeUser: BroadcastPeriscopeUser;
+    periscopeUser?: BroadcastPeriscopeUser;
     /**
      * 
      */
@@ -178,7 +178,6 @@ export function instanceOfBroadcast(value: object): value is Broadcast {
     if ((!('imageUrlSmall' in (value as Record<string, any>)) && !('image_url_small' in (value as Record<string, any>))) || ((value as Record<string, any>)['imageUrlSmall'] === undefined && (value as Record<string, any>)['image_url_small'] === undefined)) return false;
     if ((!('isHighLatency' in (value as Record<string, any>)) && !('is_high_latency' in (value as Record<string, any>))) || ((value as Record<string, any>)['isHighLatency'] === undefined && (value as Record<string, any>)['is_high_latency'] === undefined)) return false;
     if ((!('mediaKey' in (value as Record<string, any>)) && !('media_key' in (value as Record<string, any>))) || ((value as Record<string, any>)['mediaKey'] === undefined && (value as Record<string, any>)['media_key'] === undefined)) return false;
-    if ((!('periscopeUser' in (value as Record<string, any>)) && !('periscope_user' in (value as Record<string, any>))) || ((value as Record<string, any>)['periscopeUser'] === undefined && (value as Record<string, any>)['periscope_user'] === undefined)) return false;
     if ((!('pingTime' in (value as Record<string, any>)) && !('ping_time' in (value as Record<string, any>))) || ((value as Record<string, any>)['pingTime'] === undefined && (value as Record<string, any>)['ping_time'] === undefined)) return false;
     if ((!('privateChat' in (value as Record<string, any>)) && !('private_chat' in (value as Record<string, any>))) || ((value as Record<string, any>)['privateChat'] === undefined && (value as Record<string, any>)['private_chat'] === undefined)) return false;
     if (!('source' in value) || value['source'] === undefined) return false;
@@ -217,7 +216,7 @@ export function BroadcastFromJSONTyped(json: any, ignoreDiscriminator: boolean):
         'imageUrlSmall': json['image_url_small'],
         'isHighLatency': json['is_high_latency'],
         'mediaKey': json['media_key'],
-        'periscopeUser': BroadcastPeriscopeUserFromJSON(json['periscope_user']),
+        'periscopeUser': json['periscope_user'] == null ? undefined : BroadcastPeriscopeUserFromJSON(json['periscope_user']),
         'pingTime': json['ping_time'],
         'preLiveSlateUrl': json['pre_live_slate_url'] == null ? undefined : json['pre_live_slate_url'],
         'privateChat': json['private_chat'],

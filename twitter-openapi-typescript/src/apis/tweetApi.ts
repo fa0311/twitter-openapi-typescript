@@ -17,6 +17,7 @@ import {
   timelineRequest,
   trendEntriesConverter,
   tweetEntriesConverter,
+  tweetVersionEntriesConverter,
   userEntriesConverter,
   userResultConverter,
 } from '@/utils';
@@ -168,6 +169,11 @@ type GetBookmarkSearchTimelineParam = {
 };
 
 type GetExploreSidebarParam = {
+  extraParam?: { [key: string]: any };
+};
+
+type GetTweetEditHistoryParam = {
+  tweetId: string;
   extraParam?: { [key: string]: any };
 };
 
@@ -641,6 +647,24 @@ export class TweetApiUtils {
       convertFn: (e) => errorCheck(e.data.exploreSidebar.timeline, e.errors).instructions,
       param: args,
       itemsFn: trendEntriesConverter,
+    });
+  }
+
+  // Every version of an edited tweet, the latest first; empty when it was never edited.
+  async getTweetEditHistory(param: GetTweetEditHistoryParam): Promise<ResponseType> {
+    const args = {
+      tweetId: param.tweetId,
+      ...param.extraParam,
+    };
+    return timelineRequest({
+      api: this.api,
+      apiFn: this.api.getTweetEditHistoryRaw,
+      flag: this.flag.TweetEditHistory,
+      initOverrides: this.initOverrides,
+      convertFn: (e) =>
+        errorCheck(e.data.tweetResultByRestId?.result, e.errors).editHistoryTimeline.timeline?.instructions ?? [],
+      param: args,
+      itemsFn: tweetVersionEntriesConverter,
     });
   }
 }

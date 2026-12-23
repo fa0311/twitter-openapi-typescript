@@ -232,6 +232,13 @@ export const trendEntriesConverter = (item: i.TimelineAddEntry[]): i.TimelineTre
     .map((e) => e as i.TimelineTrend);
 };
 
+export const tweetVersionEntriesConverter = (item: i.TimelineAddEntry[]): TweetApiUtilsData[] => {
+  return itemContents(item)
+    .filter((e) => e.itemType == i.ContentItemType.TimelineTweet)
+    .map((e) => buildTweetApiUtils({ result: (e as i.TimelineTweet).tweetResults }))
+    .filter((e): e is NonNullable<typeof e> => e != undefined);
+};
+
 export const notificationEntriesConverter = (item: i.TimelineAddEntry[]): i.TimelineNotification[] => {
   return itemContents(item)
     .filter((e) => e.itemType == i.ContentItemType.TimelineNotification)

@@ -557,6 +557,10 @@ docs/TweetDetailResponse.md
 docs/TweetDetailResponseData.md
 docs/TweetEditControl.md
 docs/TweetEditControlInitial.md
+docs/TweetEditHistoryResponse.md
+docs/TweetEditHistoryResponseData.md
+docs/TweetEditHistoryResult.md
+docs/TweetEditHistoryResults.md
 docs/TweetEditPrespective.md
 docs/TweetFavoritersResponse.md
 docs/TweetFavoritersResponseData.md
@@ -1249,6 +1253,10 @@ src/models/TweetDetailResponse.ts
 src/models/TweetDetailResponseData.ts
 src/models/TweetEditControl.ts
 src/models/TweetEditControlInitial.ts
+src/models/TweetEditHistoryResponse.ts
+src/models/TweetEditHistoryResponseData.ts
+src/models/TweetEditHistoryResult.ts
+src/models/TweetEditHistoryResults.ts
 src/models/TweetEditPrespective.ts
 src/models/TweetFavoritersResponse.ts
 src/models/TweetFavoritersResponseData.ts

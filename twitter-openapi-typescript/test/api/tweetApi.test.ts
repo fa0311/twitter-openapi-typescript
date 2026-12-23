@@ -206,3 +206,11 @@ test('getExploreSidebar', async () => {
   response.data.data.forEach((e) => logger.log(e.name));
   expect(response.raw.response.ok).toBe(true);
 });
+
+test('getTweetEditHistory', async () => {
+  logger.log('getTweetEditHistory');
+  const client = await getClient();
+  const response = await client.getTweetApi().getTweetEditHistory({ tweetId: '2117123696863350816' });
+  response.data.data.forEach((e) => printTweet(e));
+  expect(response.data.data.length).toBeGreaterThan(1);
+});
